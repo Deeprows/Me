@@ -1,20 +1,17 @@
 # Taiwo Adesitimi — Personal Website
 
-A clean, responsive personal website built with HTML, CSS and JavaScript.
+A responsive personal website for showcasing development work, services and practical AI learning resources.
 
 ## Pages
-- `index.html` — short introduction and profile photo space
-- `portfolio.html` — selected projects
-- `services.html` — detailed services
+- `index.html` — personal introduction, capabilities and featured work
+- `portfolio.html` — selected digital projects
+- `services.html` — Android, web and AI-assisted services
+- `learn-android.html` — practical learning path for building Android apps with AI
 
-## Personalize before launch
-1. Replace `YOUR_EMAIL@example.com` in all three HTML files with your contact email.
-2. Add your portrait as `assets/images/taiwo-profile.jpg`. Replace the `portrait-placeholder` element on the homepage with:
-   `<img class="profile-photo" src="assets/images/taiwo-profile.jpg" alt="Taiwo Adesitimi">`
-   Then add `.profile-photo{width:100%;height:390px;object-fit:cover;border-radius:8px}` to the stylesheet.
-3. Add verified project screenshots and links as projects are ready.
+## Before launch
+1. Replace `YOUR_EMAIL@example.com` in the HTML files with the preferred public contact email.
+2. Add the approved profile portrait at `assets/images/profile.jpg`.
+3. Confirm project descriptions, links and service availability before promoting them.
 
-## GitHub Pages
-The site is a static HTML/CSS/JavaScript website. GitHub Pages deployment is configured through `.github/workflows/pages.yml`. Set the Pages source to **GitHub Actions** in repository Settings → Pages.
-
-No build command or framework is required.
+## Deployment
+This is a static HTML/CSS/JavaScript site. No build step is required. GitHub Pages can deploy it using the workflow in `.github/workflows/pages.yml`; set the Pages source to GitHub Actions in repository settings.
