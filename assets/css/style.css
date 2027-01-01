@@ -159,3 +159,19 @@ img,video,iframe{max-width:100%}
     max-width:390px;
   }
 }
+
+
+/* Homepage services use the same large showcase-card treatment as My Apps. */
+.data-showcase-card{flex:0 0 calc((100% - 20px)/2);min-width:285px}
+.data-showcase-card .showcase-art{height:260px}
+.service-artwork{height:100%;width:100%;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 55% 42%,#405b91,#1b2948 65%,#121b2e)}
+.service-art-label{position:absolute;left:28px;top:24px;font-size:.68rem;font-weight:800;letter-spacing:.16em;color:#d7e2ffb8}
+.service-art-symbol{font:700 7rem 'Space Grotesk';color:#e9f0ff;text-shadow:0 12px 35px #0005;z-index:1}
+.service-art-caption{position:absolute;bottom:22px;right:25px;color:#e7efff;font:600 .85rem 'Space Grotesk';z-index:1}
+.service-art-orbit{position:absolute;width:245px;height:245px;border:1px solid #b9d1ff55;border-radius:50%;box-shadow:0 0 0 35px #b9d1ff0a,0 0 0 70px #b9d1ff07}
+.service-art-website-development{background:radial-gradient(circle at 55% 42%,#367c80,#173b48 65%,#14232e)}
+.service-art-api-integrations{background:radial-gradient(circle at 55% 42%,#59479b,#211b42 65%,#15172a)}
+.service-art-ai-solutions{background:radial-gradient(circle at 55% 42%,#654ba8,#28204d 65%,#17182e)}
+.service-art-wordpress{background:radial-gradient(circle at 55% 42%,#3985a4,#18354c 65%,#132334)}
+@media(max-width:680px){.data-showcase-card{flex-basis:90%;min-width:260px}.data-showcase-card .showcase-art{height:225px}}
+
