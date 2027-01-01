@@ -6,3 +6,68 @@
 .data-detail-card .data-card-image{display:block;width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:16px}
 .data-showcase-card .showcase-copy{display:block}
 .data-showcase-card .art-chip{position:absolute;top:16px;left:16px;z-index:1}
+
+
+/* Mobile-first fit and touch-friendly horizontal card rails */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{min-width:320px}
+.container{min-width:0}
+img,video,iframe{max-width:100%}
+@media(max-width:680px){
+  .container{width:calc(100% - 32px)}
+  .site-header{padding-inline:16px}
+  .hero,.section,.academy-section{max-width:100%;overflow:hidden}
+  .hero{grid-template-columns:minmax(0,1fr);gap:8px}
+  .hero-visual{width:100%;max-width:100%;overflow:hidden}
+  .hero-orbit.orbit-one{width:min(360px,95vw)}
+  .hero-orbit.orbit-two{width:min(330px,88vw);height:min(330px,88vw)}
+  .hero-photo{max-width:75vw}
+  .float-top{right:2px}
+  .float-bottom{left:2px}
+  .section-head{min-width:0}
+  .section-head h2,.page-hero h1,.academy-copy h2{overflow-wrap:anywhere}
+  /* Every card collection becomes a native finger-swipe rail on phones. */
+  .horizontal-slider,.detail-grid,.steps{
+    display:flex;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    overflow-y:hidden;
+    width:calc(100% + 16px);
+    max-width:none;
+    gap:14px;
+    padding:5px 16px 20px 2px;
+    margin-right:-16px;
+    scroll-snap-type:x mandatory;
+    scroll-padding-left:2px;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;
+    touch-action:pan-x pan-y;
+  }
+  .horizontal-slider::-webkit-scrollbar,.detail-grid::-webkit-scrollbar,.steps::-webkit-scrollbar{display:none}
+  .horizontal-slider>.showcase-card,.detail-grid>.detail-card,.steps>.step{
+    flex:0 0 86%;
+    width:86%;
+    min-width:0;
+    max-width:390px;
+    scroll-snap-align:start;
+  }
+  .showcase-card{min-width:0}
+  .app-card{flex-basis:86%;width:86%}
+  .detail-grid{padding-bottom:35px}
+  .detail-card{padding:20px}
+  .steps{margin:25px 0; padding-bottom:18px}
+  .academy-panel{min-width:0}
+  .academy-visual{min-width:0}
+  .academy-window{max-width:90%}
+  .form-shell,.detail-cta{width:100%;min-width:0}
+  .form-grid{grid-template-columns:minmax(0,1fr)}
+  .field.full{grid-column:auto}
+  .btn{max-width:100%;white-space:normal}
+  .footer-links{row-gap:10px}
+}
+@media(max-width:380px){
+  .hero h1{font-size:clamp(2.7rem,13vw,3.4rem)}
+  .showcase-card,.detail-grid>.detail-card,.steps>.step{flex-basis:90%;width:90%}
+  .hero-meta{font-size:.7rem}
+}
