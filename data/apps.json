@@ -1,0 +1,27 @@
+{
+  "section": "apps",
+  "items": [
+    {
+      "id": "deeprowss",
+      "number": "01",
+      "category": "ENTERTAINMENT PLATFORM",
+      "title": "Deeprowss",
+      "description": "A multi-platform entertainment experience for live sports, TV and movies.",
+      "image": "assets/images/apps/deeprowss.jpg",
+      "imageAlt": "Deeprowss entertainment app",
+      "page": "deeprowss.html",
+      "featured": true
+    },
+    {
+      "id": "dias",
+      "number": "02",
+      "category": "MARKETPLACE",
+      "title": "Dias Marketplace",
+      "description": "A marketplace concept connecting buyers and sellers across home and diaspora.",
+      "image": "assets/images/apps/dias.jpg",
+      "imageAlt": "Dias Marketplace",
+      "page": "dias.html",
+      "featured": true
+    }
+  ]
+}
