@@ -175,3 +175,23 @@ img,video,iframe{max-width:100%}
 .service-art-wordpress{background:radial-gradient(circle at 55% 42%,#3985a4,#18354c 65%,#132334)}
 @media(max-width:680px){.data-showcase-card{flex-basis:90%;min-width:260px}.data-showcase-card .showcase-art{height:225px}}
 
+
+
+/* Fix homepage Services: make JSON-rendered cards direct flex items of the swipe rail. */
+#services .horizontal-slider > .data-cards[data-json-section="services"]{
+  display:contents !important;
+}
+#services .horizontal-slider > .data-cards[data-json-section="services"] > .data-showcase-card{
+  display:block;
+  flex:0 0 360px !important;
+  width:360px !important;
+  min-width:260px;
+  max-width:82vw;
+}
+@media(max-width:680px){
+  #services .horizontal-slider > .data-cards[data-json-section="services"] > .data-showcase-card{
+    flex:0 0 86% !important;
+    width:86% !important;
+    max-width:390px;
+  }
+}
