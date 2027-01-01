@@ -206,3 +206,17 @@ img,video,iframe{max-width:100%}
 .showcase-features li:before{content:"✓";color:#18e34b;font-weight:900;margin-right:9px}
 @media(max-width:760px){.deeprowss-showcase{grid-template-columns:1fr;gap:20px}.deeprowss-showcase-image{grid-row:1}.showcase-features{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.showcase-features{grid-template-columns:1fr}}
+
+
+/* Homepage layout refinements requested: mobile hero order, paired actions,
+   and remove the unused bottom section padding on all screen sizes. */
+@media(max-width:680px){
+  body:has(main > .hero) .hero{display:flex;flex-direction:column;align-items:stretch}
+  body:has(main > .hero) .hero-visual{order:-1;margin-top:0;margin-bottom:8px}
+  body:has(main > .hero) .hero-copy{order:1}
+  body:has(main > .hero) .hero-actions{display:flex;flex-wrap:nowrap;gap:9px}
+  body:has(main > .hero) .hero-actions .btn{flex:1 1 0;min-width:0;padding:12px 9px;gap:6px;font-size:clamp(.68rem,3.1vw,.88rem);white-space:nowrap}
+}
+body:has(main > .hero) .hero{padding-bottom:0}
+body:has(main > .hero) main > .section{padding-bottom:0}
+body:has(main > .hero) main > .academy-section{padding-bottom:0}
