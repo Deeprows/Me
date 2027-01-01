@@ -71,3 +71,42 @@ img,video,iframe{max-width:100%}
   .showcase-card,.detail-grid>.detail-card,.steps>.step{flex-basis:90%;width:90%}
   .hero-meta{font-size:.7rem}
 }
+
+
+/* Services catalogue: one continuous horizontal swipe rail at every screen size */
+.data-detail-grid{
+  display:flex;
+  flex-wrap:nowrap;
+  gap:18px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  width:100%;
+  padding:6px 2px 24px;
+  margin:0 0 55px;
+  scroll-snap-type:x mandatory;
+  scroll-padding-left:2px;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-x:contain;
+  scrollbar-width:thin;
+  touch-action:pan-x pan-y;
+}
+.data-detail-grid>.data-detail-card{
+  flex:0 0 clamp(270px,32%,370px);
+  width:clamp(270px,32%,370px);
+  min-width:0;
+  scroll-snap-align:start;
+}
+@media(max-width:680px){
+  .data-detail-grid{
+    width:calc(100% + 16px);
+    margin-right:-16px;
+    padding-right:16px;
+    scrollbar-width:none;
+  }
+  .data-detail-grid::-webkit-scrollbar{display:none}
+  .data-detail-grid>.data-detail-card{
+    flex:0 0 86%;
+    width:86%;
+    max-width:390px;
+  }
+}
