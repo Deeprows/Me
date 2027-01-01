@@ -1,0 +1,60 @@
+{
+  "section": "services",
+  "items": [
+    {
+      "id": "mobile-app-development",
+      "number": "01",
+      "category": "MOBILE",
+      "title": "Mobile app development",
+      "description": "Android and Flutter apps built around your users, goals and business needs.",
+      "image": "assets/images/services/mobile-app-development.jpg",
+      "imageAlt": "Mobile app development",
+      "page": "flutter-apps.html",
+      "featured": true
+    },
+    {
+      "id": "website-development",
+      "number": "02",
+      "category": "WEB",
+      "title": "Website development",
+      "description": "Responsive business, portfolio and landing-page websites that build trust.",
+      "image": "assets/images/services/website-development.jpg",
+      "imageAlt": "Website development",
+      "page": "websites.html",
+      "featured": true
+    },
+    {
+      "id": "api-integrations",
+      "number": "03",
+      "category": "CONNECT",
+      "title": "APIs & integrations",
+      "description": "Payments, authentication, data and third-party services connected reliably.",
+      "image": "assets/images/services/api-integrations.jpg",
+      "imageAlt": "API integrations",
+      "page": "api-integration.html",
+      "featured": true
+    },
+    {
+      "id": "ai-solutions",
+      "number": "04",
+      "category": "AI",
+      "title": "AI-powered solutions",
+      "description": "Useful AI features, prototypes and automations that solve real problems.",
+      "image": "assets/images/services/ai-solutions.jpg",
+      "imageAlt": "AI-powered solutions",
+      "page": "ai-solutions.html",
+      "featured": true
+    },
+    {
+      "id": "wordpress",
+      "number": "05",
+      "category": "WORDPRESS",
+      "title": "WordPress websites",
+      "description": "Flexible websites with an easy-to-manage content experience.",
+      "image": "assets/images/services/wordpress.jpg",
+      "imageAlt": "WordPress website",
+      "page": "wordpress.html",
+      "featured": true
+    }
+  ]
+}
