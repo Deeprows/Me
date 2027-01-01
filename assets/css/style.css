@@ -110,3 +110,52 @@ img,video,iframe{max-width:100%}
     max-width:390px;
   }
 }
+
+
+/* Force JSON catalogues (Services and My Apps) into horizontal swipe rails. */
+.data-detail-grid{
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  align-items:stretch;
+  gap:20px;
+  width:100%;
+  max-width:100%;
+  overflow-x:auto !important;
+  overflow-y:hidden !important;
+  padding:8px 4px 28px;
+  margin:0 0 55px;
+  scroll-snap-type:x mandatory;
+  scroll-padding-inline:4px;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-x:contain;
+  scrollbar-width:thin;
+}
+.data-detail-grid > .data-detail-card{
+  display:block;
+  flex:0 0 360px !important;
+  width:360px !important;
+  min-width:260px;
+  max-width:80vw;
+  scroll-snap-align:start;
+}
+.data-detail-grid > .data-detail-card .data-card-image{
+  width:100%;
+  height:190px;
+  object-fit:cover;
+}
+@media(max-width:680px){
+  .data-detail-grid{
+    width:calc(100% + 17px);
+    max-width:none;
+    margin-right:-17px;
+    padding-right:17px;
+    scrollbar-width:none;
+  }
+  .data-detail-grid::-webkit-scrollbar{display:none}
+  .data-detail-grid > .data-detail-card{
+    flex:0 0 86% !important;
+    width:86% !important;
+    max-width:390px;
+  }
+}
