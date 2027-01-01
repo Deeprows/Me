@@ -220,3 +220,15 @@ img,video,iframe{max-width:100%}
 body:has(main > .hero) .hero{padding-bottom:0}
 body:has(main > .hero) main > .section{padding-bottom:0}
 body:has(main > .hero) main > .academy-section{padding-bottom:0}
+
+
+/* Mobile homepage hero sequence: heading, portrait, then introduction. */
+@media(max-width:680px){
+  body:has(main > .hero) .hero-copy{display:contents}
+  body:has(main > .hero) .hero-copy>.eyebrow{order:0}
+  body:has(main > .hero) .hero-copy>h1{order:1}
+  body:has(main > .hero) .hero-visual{order:2;margin-top:4px;margin-bottom:8px}
+  body:has(main > .hero) .hero-copy>.hero-lead{order:3}
+  body:has(main > .hero) .hero-copy>.hero-actions{order:4}
+  body:has(main > .hero) .hero-copy>.hero-meta{order:5}
+}
